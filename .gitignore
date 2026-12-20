@@ -1,0 +1,8 @@
+/flush-plan
+/flush-plan.exe
+*.test
+coverage.out
+.env*
+.DS_Store
+.idea/
+.vscode/
